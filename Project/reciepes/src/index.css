@@ -1,0 +1,38 @@
+@import "tailwindcss";
+body::-webkit-scrollbar{
+    display: none;
+}
+.hero{
+    background-image:url(./images/back.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.links{
+    @apply flex gap-3 ;
+}
+.links li{
+    @apply py-1 px-2 hover:bg-[#fa8909] rounded-[0.2rem] cursor-pointer transition-all ease-in-out duration-500 font-semibold ; 
+}
+.offer{
+    /* box-shadow:2px 5px 3px #989696; */
+    /* https://smoothshadows.com/#djEsMSw3LDAuMTIsNDUsNDIsNiwjMDMwNzEyLCNmM2Y0ZjYsI2ZmZmZmZiwy */
+box-shadow: 0px 1px 1px rgba(3, 7, 18, 0.02),
+  0px 3px 4px rgba(3, 7, 18, 0.03),
+  1px 8px 8px rgba(3, 7, 18, 0.05),
+  2px 14px 15px rgba(3, 7, 18, 0.07),
+  3px 21px 23px rgba(3, 7, 18, 0.09),
+  4px 31px 33px rgba(3, 7, 18, 0.10),
+  6px 42px 45px rgba(3, 7, 18, 0.12);
+
+}
+ 
+.card:hover{
+    transform: scale(1.1);
+}
+.circ {
+  box-shadow: 0 4px 6px rgba(240, 206, 206, 0.4);
+}
+.cart-details::-webkit-scrollbar{
+    display: none;
+}

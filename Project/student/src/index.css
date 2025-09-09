@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.forms input{
+    @apply border-b-2 border-solid border-[#000] rounded-[0.5rem] p-2 outline-none;
+}
+.tabl tr{
+    @apply border-b-1 border-solid border-[#000] ;
+}
+.tabl td{
+    @apply text-center border-r-1 border-solid border-[#000] ;
+}
+.tabl th{
+    @apply bg-[#0f0538] text-white;
+}
+.tabl tr:nth-child(odd){
+    @apply bg-[#bdb9b9];
+}

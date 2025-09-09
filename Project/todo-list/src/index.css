@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+body{
+    @apply bg-[#f1dada] ;
+}

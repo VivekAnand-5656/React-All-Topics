@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Navbar */
+.navlink{
+    @apply font-semibold text-white hover:bg-[#639d9d] py-2 px-3 rounded-[0.5rem] cursor-pointer transition-all ease-in-out duration-500 ;
+}
